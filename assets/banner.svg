@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280">
+  <defs>
+    <style>
+      @keyframes pulse-draw {
+        0%   { stroke-dashoffset: 300; opacity: 0.2; }
+        40%  { opacity: 1; }
+        100% { stroke-dashoffset: -300; opacity: 0.2; }
+      }
+      @keyframes fade-up {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes node-glow {
+        0%, 100% { opacity: 0.5; r: 4; }
+        50%       { opacity: 1;   r: 6; }
+      }
+      @keyframes ring-spin {
+        from { stroke-dashoffset: 0; }
+        to   { stroke-dashoffset: -63; }
+      }
+      @keyframes metric-in {
+        from { opacity: 0; transform: translateX(-6px); }
+        to   { opacity: 1; transform: translateX(0); }
+      }
+      .pulse-line { animation: pulse-draw 4s ease-in-out infinite; stroke-dasharray: 60 240; }
+      .bottom-pulse { animation: pulse-draw 6s ease-in-out infinite; stroke-dasharray: 40 820; }
+      .title-text  { animation: fade-up 0.8s ease 0.1s both; }
+      .sub-text    { animation: fade-up 0.8s ease 0.4s both; }
+      .badge-group { animation: fade-up 0.8s ease 0.7s both; }
+      .node-1 { animation: node-glow 2.4s ease-in-out 0s infinite; }
+      .node-2 { animation: node-glow 2.4s ease-in-out 0.6s infinite; }
+      .node-3 { animation: node-glow 2.4s ease-in-out 1.2s infinite; }
+      .node-4 { animation: node-glow 2.4s ease-in-out 1.8s infinite; }
+      .ring-dash { animation: ring-spin 8s linear infinite; stroke-dasharray: 20 43; }
+      .m1 { animation: metric-in 0.6s ease 1.0s both; }
+      .m2 { animation: metric-in 0.6s ease 1.2s both; }
+      .m3 { animation: metric-in 0.6s ease 1.4s both; }
+    </style>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0F1E3A"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="280" fill="url(#bgGrad)"/>
+
+  <!-- Subtle grid -->
+  <line x1="0" y1="93" x2="900" y2="93" stroke="#1E293B" stroke-width="1"/>
+  <line x1="0" y1="186" x2="900" y2="186" stroke="#1E293B" stroke-width="1"/>
+  <line x1="225" y1="0" x2="225" y2="280" stroke="#1E293B" stroke-width="1"/>
+  <line x1="450" y1="0" x2="450" y2="280" stroke="#1E293B" stroke-width="1"/>
+  <line x1="675" y1="0" x2="675" y2="280" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- ── LOGO MARK (left) ─────────────────────────────── -->
+  <g transform="translate(72, 60)">
+    <!-- Cardinal stubs -->
+    <line x1="80" y1="22"  x2="80" y2="5"   stroke="#06B6D4" stroke-width="2" opacity="0.45"/>
+    <line x1="138" y1="80" x2="155" y2="80" stroke="#2563EB" stroke-width="2" opacity="0.45"/>
+    <line x1="80"  y1="138" x2="80" y2="155" stroke="#06B6D4" stroke-width="2" opacity="0.45"/>
+    <line x1="22"  y1="80" x2="5"  y2="80"  stroke="#2563EB" stroke-width="2" opacity="0.45"/>
+    <!-- External nodes (animated) -->
+    <circle class="node-1" cx="80" cy="3"   r="4" fill="#06B6D4" filter="url(#glow)"/>
+    <circle class="node-2" cx="157" cy="80" r="4" fill="#2563EB" filter="url(#glow)"/>
+    <circle class="node-3" cx="80" cy="157" r="4" fill="#06B6D4" filter="url(#glow)"/>
+    <circle class="node-4" cx="3"  cy="80"  r="4" fill="#2563EB" filter="url(#glow)"/>
+    <!-- O ring -->
+    <circle cx="80" cy="80" r="58" stroke="#1E3A5F" stroke-width="3" fill="none"/>
+    <circle cx="80" cy="80" r="58" stroke="#06B6D4" stroke-width="2.5" fill="none"
+            class="ring-dash"/>
+    <!-- Ops pulse line inside O ring -->
+    <path d="M22,80 L36,80 L42,54 L52,106 L62,54 L72,106 L80,80 L90,80 L138,80"
+          stroke="#06B6D4" stroke-width="3" fill="none"
+          stroke-linecap="round" stroke-linejoin="round"
+          class="pulse-line"
+          filter="url(#glow)"/>
+  </g>
+
+  <!-- ── WORDMARK (center-right) ──────────────────────── -->
+  <g transform="translate(310, 55)">
+    <text class="title-text"
+          font-family="'Segoe UI', 'SF Pro Display', system-ui, sans-serif"
+          font-size="74" font-weight="700" fill="url(#titleGrad)"
+          letter-spacing="-3">OPSVEX</text>
+
+    <text class="sub-text" y="52"
+          font-family="'Segoe UI', system-ui, sans-serif"
+          font-size="16" fill="#64748B" letter-spacing="3">
+      TECHNOLOGY &amp; INTELLIGENT SERVICES
+    </text>
+
+    <!-- Service badges -->
+    <g class="badge-group" transform="translate(0, 74)">
+      <!-- Cloud -->
+      <rect rx="5" width="90" height="26" fill="#2563EB" opacity="0.18"/>
+      <rect rx="5" width="90" height="26" fill="none" stroke="#2563EB" stroke-width="0.8" opacity="0.4"/>
+      <text x="10" y="17" font-family="'Courier New', monospace" font-size="11" fill="#7DD3FC">☁  Cloud</text>
+      <!-- IoT -->
+      <rect x="98" rx="5" width="70" height="26" fill="#06B6D4" opacity="0.12"/>
+      <rect x="98" rx="5" width="70" height="26" fill="none" stroke="#06B6D4" stroke-width="0.8" opacity="0.4"/>
+      <text x="108" y="17" font-family="'Courier New', monospace" font-size="11" fill="#67E8F9">⬡ IoT</text>
+      <!-- Observability -->
+      <rect x="176" rx="5" width="128" height="26" fill="#06B6D4" opacity="0.12"/>
+      <rect x="176" rx="5" width="128" height="26" fill="none" stroke="#06B6D4" stroke-width="0.8" opacity="0.4"/>
+      <text x="186" y="17" font-family="'Courier New', monospace" font-size="11" fill="#67E8F9">◎ Observability</text>
+      <!-- Integrations -->
+      <rect x="312" rx="5" width="110" height="26" fill="#8B5CF6" opacity="0.15"/>
+      <rect x="312" rx="5" width="110" height="26" fill="none" stroke="#8B5CF6" stroke-width="0.8" opacity="0.4"/>
+      <text x="322" y="17" font-family="'Courier New', monospace" font-size="11" fill="#C4B5FD">⇄ Integration</text>
+      <!-- 24/7 -->
+      <rect x="430" rx="5" width="90" height="26" fill="#22C55E" opacity="0.12"/>
+      <rect x="430" rx="5" width="90" height="26" fill="none" stroke="#22C55E" stroke-width="0.8" opacity="0.4"/>
+      <text x="440" y="17" font-family="'Courier New', monospace" font-size="11" fill="#86EFAC">✓ 24/7 Ops</text>
+    </g>
+
+    <!-- Live metrics strip -->
+    <g transform="translate(0, 126)">
+      <rect rx="6" width="530" height="60" fill="#0F172A" opacity="0.8"/>
+      <rect rx="6" width="530" height="60" fill="none" stroke="#1E293B" stroke-width="1"/>
+      <!-- Metric 1 -->
+      <g class="m1" transform="translate(20, 10)">
+        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">SLA GARANTIZADO</text>
+        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#22C55E">99.9%</text>
+      </g>
+      <!-- Divider -->
+      <line x1="130" y1="10" x2="130" y2="50" stroke="#1E293B" stroke-width="1"/>
+      <!-- Metric 2 -->
+      <g class="m2" transform="translate(150, 10)">
+        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">TIEMPO RESPUESTA</text>
+        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#06B6D4">&lt;15 min</text>
+      </g>
+      <!-- Divider -->
+      <line x1="300" y1="10" x2="300" y2="50" stroke="#1E293B" stroke-width="1"/>
+      <!-- Metric 3 -->
+      <g class="m3" transform="translate(320, 10)">
+        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">REDUCCIÓN INCIDENTES</text>
+        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#2563EB">−40%</text>
+      </g>
+      <!-- Pulse indicator -->
+      <g transform="translate(460, 18)">
+        <circle cx="8" cy="8" r="4" fill="#22C55E" opacity="0.3"/>
+        <circle cx="8" cy="8" r="2" fill="#22C55E"/>
+        <text x="18" y="12" font-family="'Courier New', monospace" font-size="9" fill="#22C55E">LIVE</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom pulse line (decorative) -->
+  <path d="M0,265 L150,265 L200,248 L230,282 L260,240 L295,275 L330,252 L360,265 L900,265"
+        stroke="#2563EB" stroke-width="1.2" fill="none" opacity="0.25"
+        class="bottom-pulse"/>
+
+  <!-- Bottom border -->
+  <line x1="0" y1="279" x2="900" y2="279" stroke="#1E293B" stroke-width="1"/>
+</svg>
