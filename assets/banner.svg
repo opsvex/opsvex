@@ -87,14 +87,14 @@
   <!-- ── WORDMARK (center-right) ──────────────────────── -->
   <g transform="translate(310, 55)">
     <text class="title-text"
-          font-family="'Segoe UI', 'SF Pro Display', system-ui, sans-serif"
+          font-family="'Segoe UI','SF Pro Display','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif"
           font-size="74" font-weight="700" fill="url(#titleGrad)"
           letter-spacing="-3">OPSVEX</text>
 
     <text class="sub-text" y="52"
-          font-family="'Segoe UI', system-ui, sans-serif"
+          font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif"
           font-size="16" fill="#64748B" letter-spacing="3">
-      TECHNOLOGY &amp; INTELLIGENT SERVICES
+      TECNOLOGÍA PARA OPERACIONES CRÍTICAS
     </text>
 
     <!-- Service badges -->
@@ -102,23 +102,23 @@
       <!-- Cloud -->
       <rect rx="5" width="90" height="26" fill="#2563EB" opacity="0.18"/>
       <rect rx="5" width="90" height="26" fill="none" stroke="#2563EB" stroke-width="0.8" opacity="0.4"/>
-      <text x="10" y="17" font-family="'Courier New', monospace" font-size="11" fill="#7DD3FC">☁  Cloud</text>
+      <text x="10" y="17" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#7DD3FC">☁  Cloud</text>
       <!-- IoT -->
       <rect x="98" rx="5" width="70" height="26" fill="#06B6D4" opacity="0.12"/>
       <rect x="98" rx="5" width="70" height="26" fill="none" stroke="#06B6D4" stroke-width="0.8" opacity="0.4"/>
-      <text x="108" y="17" font-family="'Courier New', monospace" font-size="11" fill="#67E8F9">⬡ IoT</text>
+      <text x="108" y="17" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#67E8F9">⬡ IoT</text>
       <!-- Observability -->
       <rect x="176" rx="5" width="128" height="26" fill="#06B6D4" opacity="0.12"/>
       <rect x="176" rx="5" width="128" height="26" fill="none" stroke="#06B6D4" stroke-width="0.8" opacity="0.4"/>
-      <text x="186" y="17" font-family="'Courier New', monospace" font-size="11" fill="#67E8F9">◎ Observability</text>
+      <text x="186" y="17" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#67E8F9">◎ Observability</text>
       <!-- Integrations -->
       <rect x="312" rx="5" width="110" height="26" fill="#8B5CF6" opacity="0.15"/>
       <rect x="312" rx="5" width="110" height="26" fill="none" stroke="#8B5CF6" stroke-width="0.8" opacity="0.4"/>
-      <text x="322" y="17" font-family="'Courier New', monospace" font-size="11" fill="#C4B5FD">⇄ Integration</text>
+      <text x="322" y="17" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#C4B5FD">⇄ Integration</text>
       <!-- 24/7 -->
       <rect x="430" rx="5" width="90" height="26" fill="#22C55E" opacity="0.12"/>
       <rect x="430" rx="5" width="90" height="26" fill="none" stroke="#22C55E" stroke-width="0.8" opacity="0.4"/>
-      <text x="440" y="17" font-family="'Courier New', monospace" font-size="11" fill="#86EFAC">✓ 24/7 Ops</text>
+      <text x="440" y="17" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#86EFAC">✓ 24/7 Ops</text>
     </g>
 
     <!-- Live metrics strip -->
@@ -127,28 +127,28 @@
       <rect rx="6" width="530" height="60" fill="none" stroke="#1E293B" stroke-width="1"/>
       <!-- Metric 1 -->
       <g class="m1" transform="translate(20, 10)">
-        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">SLA GARANTIZADO</text>
-        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#22C55E">99.9%</text>
+        <text font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" fill="#475569">OBJETIVO DE DISEÑO</text>
+        <text y="24" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,system-ui" font-size="22" font-weight="700" fill="#22C55E">99.9%</text>
       </g>
       <!-- Divider -->
       <line x1="130" y1="10" x2="130" y2="50" stroke="#1E293B" stroke-width="1"/>
       <!-- Metric 2 -->
       <g class="m2" transform="translate(150, 10)">
-        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">TIEMPO RESPUESTA</text>
-        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#06B6D4">&lt;15 min</text>
+        <text font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" fill="#475569">RESPUESTA INCIDENTES</text>
+        <text y="24" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,system-ui" font-size="22" font-weight="700" fill="#06B6D4">&lt;15 min</text>
       </g>
       <!-- Divider -->
       <line x1="300" y1="10" x2="300" y2="50" stroke="#1E293B" stroke-width="1"/>
       <!-- Metric 3 -->
       <g class="m3" transform="translate(320, 10)">
-        <text font-family="'Courier New', monospace" font-size="9" fill="#475569">REDUCCIÓN INCIDENTES</text>
-        <text y="24" font-family="'Segoe UI', system-ui" font-size="22" font-weight="700" fill="#2563EB">−40%</text>
+        <text font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" fill="#475569">GARANTÍA POR ENTREGA</text>
+        <text y="24" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,system-ui" font-size="22" font-weight="700" fill="#2563EB">30 días</text>
       </g>
       <!-- Pulse indicator -->
       <g transform="translate(460, 18)">
         <circle cx="8" cy="8" r="4" fill="#22C55E" opacity="0.3"/>
         <circle cx="8" cy="8" r="2" fill="#22C55E"/>
-        <text x="18" y="12" font-family="'Courier New', monospace" font-size="9" fill="#22C55E">LIVE</text>
+        <text x="18" y="12" font-family="'Courier New','DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" fill="#22C55E">LIVE</text>
       </g>
     </g>
   </g>
